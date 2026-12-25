@@ -37,8 +37,12 @@ La prima volta lo script crea una chiave di firma `chiave.jks`: conservala e non
 | `Gioco.java`, `Partita.java`, `Suoni.java` | Base dei videogiochi, invio e suoni |
 | `MainActivity.java` | Interfaccia |
 
+## Licenza
+
+Copyright (C) 2026 danielecorte. Software libero, distribuito con licenza **GNU GPL versione 3 o successiva** (file `LICENSE`): puoi usarlo, studiarlo, modificarlo e ridistribuirlo, purché chi lo ridistribuisce dia anche il codice sorgente con la stessa licenza. Nessuna garanzia.
+
 ## Note
 
-Progetto indipendente, non legato al produttore dei pannelli. Il carattere Barlow Condensed è distribuito con licenza SIL Open Font License (`assets/OFL.txt`).
+Progetto indipendente, non legato al produttore dei pannelli. I loghi nei preset restano dei rispettivi proprietari. Il carattere Barlow Condensed è distribuito con licenza SIL Open Font License (`assets/OFL.txt`).
 
 [www.needforforks.com](https://www.needforforks.com)

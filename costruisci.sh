@@ -16,7 +16,7 @@ CHIAVE="${CHIAVE:-chiave.jks}"; export PAROLA="${PAROLA:-android}"
 
 "$BT/aapt2" compile --dir res -o "$T/res.zip"
 "$BT/aapt2" link -I "$JAR" --manifest AndroidManifest.xml -A assets -o "$T/app.apk" \
-    --min-sdk-version 33 --target-sdk-version 36 --version-code 15 --version-name 4.8 "$T/res.zip"
+    --min-sdk-version 33 --target-sdk-version 36 --version-code 16 --version-name 4.9 "$T/res.zip"
 mkdir "$T/classi"
 javac -Xlint:all,-options -source 17 -target 17 -cp "$JAR" -d "$T/classi" src/it/ledpanel/*.java
 "$BT/d8" --release --min-api 33 --lib "$JAR" --output "$T" $(find "$T/classi" -name '*.class')

@@ -551,7 +551,10 @@ public final class MainActivity extends Activity {
     private void costruisciGiochi(LinearLayout v) {
         setVolumeControlStream(android.media.AudioManager.STREAM_MUSIC);
         gioco = Math.min(Gioco.NOMI.length - 1, memoria.getInt("gioco", 0));
-        scelta(v, "Gioco", Gioco.NOMI, gioco).setOnItemSelectedListener(new AdapterView.OnItemSelectedListener() {
+        Spinner elenco = scelta(v, "Gioco", Gioco.NOMI, gioco);
+        // All'etichetta basta il suo spazio: il resto serve ai nomi lunghi.
+        ((LinearLayout) elenco.getParent()).getChildAt(0).setLayoutParams(new LinearLayout.LayoutParams(-2, -2));
+        elenco.setOnItemSelectedListener(new AdapterView.OnItemSelectedListener() {
             @Override public void onItemSelected(AdapterView<?> p, View w, int i, long id) {
                 if (i != gioco) scegliGioco(i);
             }
